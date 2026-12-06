@@ -1,18 +1,11 @@
-# Manutenção PC Rodrigues
+# Manutenção Total Rodrigues
 
-Programa de manutenção para Windows 10/11: estado do PC (temperaturas, memória, discos, energia),
-apps de arranque, arrumação do ambiente de trabalho e limpeza de espaço.
+Programa de manutenção do Windows: limpeza de espaço, arrumar o ambiente de trabalho, apps de arranque, temperaturas, plano de energia e reparação do Windows.
 
-## Instalar
+**Descarregar:** [ManutencaoTotal-Setup.exe](https://raw.githubusercontent.com/DarkWolfP/manutencao-pc-download/main/ManutencaoTotal-Setup.exe)
 
-Descarrega o [**ManutencaoPC-Setup.exe**](https://github.com/DarkWolfP/manutencao-pc-download/raw/main/ManutencaoPC-Setup.exe) e abre-o.
+Depois de instalado, o programa procura atualizações sozinho sempre que abre.
 
-Se aparecer "O Windows protegeu o seu PC", carrega em **Mais informações** → **Executar mesmo assim**
-(o programa não tem assinatura de empresa).
+Substitui o antigo *Manutenção PC Rodrigues* (quem o tiver recebe o programa novo como atualização).
 
-## Atualizações
-
-O programa procura versões novas sozinho quando abre (Definições → Atualizações).
-
----
 © 2026 Paulo Rodrigues. Todos os direitos reservados.
