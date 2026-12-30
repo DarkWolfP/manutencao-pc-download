@@ -1,6 +1,6 @@
 {
-  "versao": "1.4",
+  "versao": "1.5",
   "url": "https://raw.githubusercontent.com/DarkWolfP/manutencao-pc-download/main/ManutencaoTotal-Setup.exe",
-  "sha256": "3495fce630c6e8706e82ff849ac3e255305433e38fa4c899501f731ed07afe96",
-  "notas": "Página nova: Segurança. Vê se o PC está protegido, diz o que há para tratar e mostra o que mudou desde a última vez. Só olha, não muda nada sozinha."
+  "sha256": "0f0e7ceeb2e9897e222fdca6582834348b23f309bc62dffeef242da6b1c71c84",
+  "notas": "Página nova: PC novo. Escolhe os programas que queres de um catálogo, ou procura outros, e a app instala-os todos de seguida. Também vê as drives do PC e diz se falta alguma. Só instala o que escolheres."
 }
